@@ -9,4 +9,8 @@ The Hardware component of the **pPeppy** has the following features:
 * The audio output is through the Bluetooth speaker.
 * The only way to control player is via Web Browser running on any computer/mobile device connected to the local network.
 
+The software of the player is based on a regular Peppy Player headless [disk image](https://github.com/project-owner/PeppyPlayers.doc/wiki/Disk-Images).
+
+The enclosure for the player was created from the Wall Outlet Adapter.
+
 [<<Previous](https://github.com/project-owner/PeppyPlayers.doc/wiki) | [Next>>](https://github.com/project-owner/picoPeppy.doc/wiki/Hardware)
