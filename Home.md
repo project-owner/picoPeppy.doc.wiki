@@ -1,3 +1,5 @@
+**CAUTION!** This project is only for people who are experienced in working with high voltage electricity as it assumes the work with the high voltage main power. Be very careful working with a high voltage. If you are the beginner just connect a regular +5V power supply to the Raspberry Pi Zero W board.
+
 **pPeppy** is the headless (no GUI) model of the [Peppy Player](https://github.com/project-owner/PeppyPlayers.doc/wiki/Home). It connects to the Internet over Wi-Fi and for audio playback to Bluetooth devices.
 
 <p align="center">
