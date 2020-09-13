@@ -5,3 +5,5 @@ The Wi-Fi connection should be configured before the assembling process. [Some U
 ## Bluetooth
 
 Any Bluetooth speaker can be used for audio playback. The [Peppy Player UI](https://github.com/project-owner/Peppy.doc/wiki/Network#connecting-bluetooth-device) was used to configure the Bluetooth Speaker.
+
+[<<Previous](https://github.com/project-owner/picoPeppy.doc/wiki/Hardware) | [Next>>](https://github.com/project-owner/picoPeppy.doc/wiki/Software)
