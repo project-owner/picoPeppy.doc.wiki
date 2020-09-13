@@ -1,5 +1,3 @@
-## Components
-
 The following image shows all hardware ingredients which were used to create the **pPeppy** Player. You can use another appropriate components but this wiki will describe installation and configuration of the particular hardware components shown below.
 
 <p align="center">
