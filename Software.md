@@ -1,0 +1,3 @@
+The [**Peppy Player Headless disk image**](https://github.com/project-owner/PeppyPlayers.doc/wiki/Disk-Images) was installed on the 8GB SD-card and inserted into the Raspberry Pi Zero W. After connecting USB-Ethernet Adapter and Power supply the Wi-Fi and Bluetooth networks were configured from the [Web UI](https://github.com/project-owner/Peppy.doc/wiki/Web-UI). The Bluetooth installation needs one or two reboots.
+
+[<<Previous](https://github.com/project-owner/picoPeppy.doc/wiki/Connections)
