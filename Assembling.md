@@ -1,3 +1,5 @@
+**CAUTION! This project is only for people who are experienced in working with high voltage electricity as it assumes the work with the high voltage main power. Be very careful working with a high voltage. If you are the beginner just connect a regular +5V power supply to the Raspberry Pi Zero W board.**
+
 The following image shows the **pPeppy Player** assembling process.
 
 <p align="center">
