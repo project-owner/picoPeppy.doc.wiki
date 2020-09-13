@@ -13,4 +13,10 @@ The software of the player is based on a regular Peppy Player headless [disk ima
 
 The enclosure for the player was created from the Wall Outlet Adapter.
 
+The player in action:
+
+<p align="center">
+[[https://raw.githubusercontent.com/project-owner/picoPeppy.doc/master/images/pp-5.jpg|alt=pp-5]]
+</p>
+
 [<<Previous](https://github.com/project-owner/PeppyPlayers.doc/wiki) | [Next>>](https://github.com/project-owner/picoPeppy.doc/wiki/Hardware)
